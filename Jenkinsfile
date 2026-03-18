@@ -8,9 +8,8 @@ pipeline{
       }
       stage('Publish'){
         steps{
-          publishHTML([allowMissing:true, alwaysLinkToLastBuild:false, keepAll:false, reportDir:'.', reportFiles:'test.html', reportName:'YashSingh'])
-
-}
-}
-}
+          publishHTML([allowMissing:true, alwaysLinkToLastBuild:false, keepAll:false, reportDir:'.', reportFiles:'test.html', reportName:'HtmlRepport'])
+          }
+      }
+  }
 }
